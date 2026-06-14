@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Journal · 기록 — PIRANESI</title>
+  <meta name="description" content= "모든 홀에는 하나의 기록이 남겨져 있다. 기록을 따라 궁전의 비밀을 탐험하라." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Noto+Serif+KR:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="dive-veil" aria-hidden="true"></div>
+
+  <!-- ===== NAV ===== -->
+  <nav class="nav nav--hero-dark">
+    <a href="index.html" class="nav__brand">피라네시</a>
+    <ul class="nav__links">
+      <li><a href="house.html">The House</a></li>
+      <li><a href="journal.html" aria-current="page">The Journal</a></li>
+      <li><a href="index.html#author">Author</a></li>
+      <li><a href="index.html#trailer">Trailer</a></li>
+    </ul>
+    <a href="https://product.kyobobook.co.kr/detail/S000001029413" target="_blank" rel="noopener noreferrer" class="nav__cta">책 구매하기</a>
+    <button class="nav__toggle" aria-label="메뉴 열기">MENU</button>
+  </nav>
+
+  <!-- ===== JOURNAL HERO (마커) ===== -->
+  <header class="hero hero--dark">
+    <img class="hero__bg" data-parallax="0.25" src="assets/img/hall-birds.png" alt="홀로 선 인물이 바라보는 빛의 홀" />
+    <div class="journal-markers">
+      <a class="marker" href="#hall-14" data-target="#hall-14" style="top:50%; left:18%">
+        <span class="marker__no">첫번째 기록</span>
+        <p class="marker__name">폭우가<br />차오르는 홀</p>
+        <span class="marker__dot"></span>
+      </a>
+      <a class="marker marker--hide-sm" href="#hall-27" data-target="#hall-27" style="top:64%; left:32%">
+        <span class="marker__no">다섯번째 기록</span>
+        <p class="marker__name">앨버트로스<br />맞이하는 홀</p>
+        <span class="marker__dot"></span>
+      </a>
+      <a class="marker" href="#hall-48" data-target="#hall-48" style="top:40%; left:74%">
+        <span class="marker__no">스물세번째 기록</span>
+        <p class="marker__name">물고기잡는<br />좋은 장소의 홀</p>
+        <span class="marker__dot"></span>
+      </a>
+      <a class="marker marker--hide-sm" href="#hall-45" data-target="#hall-45" style="top:62%; left:68%">
+        <span class="marker__no">마흔다섯번째 기록</span>
+        <p class="marker__name">새들이 머무는<br />회랑</p>
+        <span class="marker__dot"></span>
+      </a>
+    </div>
+    <div class="hero__inner">
+      <span class="eyebrow">The Journal · 기록</span>
+     <!-- 작게 -->
+<h1 class="hero__title" style="font-size:clamp(1rem,2.5vw,2rem); letter-spacing:.04em; font-weight:600">모든 홀에는<br />하나의 기록이 남겨져 있다.</h1>
+      <p class="hero__sub">기록을 따라 궁전의 비밀을 탐험하라.</p>
+    </div>
+    <div class="hero__scroll">Explore</div>
+  </header>
+
+  <!-- ===== SCROLL HALLS (밝은 신성 톤) ===== -->
+  <main>
+    <section class="hall" id="hall-01">
+      <img class="hall__bg" src="assets/img/hall-statue.png" alt="빛이 스며드는 홀" />
+      <div class="hall__inner" data-reveal>
+        <div class="hall__no">01</div>
+        <p class="hall__line">첫번째 기록.<br />오늘은 폭우가 쏟아져, 물이 조금씩 차오르기 시작했다.</p>
+      </div>
+    </section>
+    <section class="hall" id="hall-05">
+      <img class="hall__bg" src="assets/img/hall-birds.png" alt="새들이 날아오르는 홀" />
+      <div class="hall__inner" data-reveal>
+        <div class="hall__no">05</div>
+        <p class="hall__line">다섯번째 기록.<br />앨버트로스 한 마리가 날아오른다. 봄이 머지않았다.</p>
+      </div>
+    </section>
+    <section class="hall" id="hall-23">
+      <img class="hall__bg" src="assets/img/hall-chains.png" alt="사슬이 드리운 대운하" />
+      <div class="hall__inner" data-reveal>
+        <div class="hall__no">23</div>
+        <p class="hall__line">스물세번째 기록.<br />물고기를 잡기 좋은 장소를 발견했다. 조수를 기록해 둔다.</p>
+      </div>
+    </section>
+
+      <section class="hall" id="hall-38">
+      <img class="hall__bg" src="assets/img/02.png" alt="사슬이 드리운 대운하" />
+      <div class="hall__inner" data-reveal>
+        <div class="hall__no">38</div>
+        <p class="hall__line">서른여덟번째 기록.<br />빛이 머무는 낮의 홀 16번째 사람을 만나다.</p>
+      </div>
+    </section>
+
+      <section class="hall" id="hall-45">
+      <img class="hall__bg" src="assets/img/01.png" alt="사슬이 드리운 대운하" />
+      <div class="hall__inner" data-reveal>
+        <div class="hall__no">45</div>
+        <p class="hall__line">마흔다섯번째 기록.<br /> 은하가 내려앉는 밤의 홀</p>
+      </div>
+    </section>
+
+    <br>
+    <br>
+    <!-- ===== 사이트 · 책 소개 (이미지 다음에 등장) ===== -->
+    <section class="section intro container" style="padding-top:0">
+      <span class="eyebrow" data-reveal>About · 이 기록에 대하여</span>
+      <p class="intro__text" data-reveal data-delay="1" style="margin-top:1.5rem; max-width:54ch">
+        끝없이 이어지는 홀과 수많은 조각상으로 가득한 집, 피라네시는 그 공간을 탐험하고 기록하는 이야기다.
+        이 책은 주인공이 자신 외에도 이 공간에 다른 존재가 있을지 모른다는 의문에서 출발한다.
+        그는 넓은 집의 홀을 탐험하며 다양한 기록을 남긴다. 특히 시간이 지날수록 집의 정체와 다른 사람들,
+        그리고 의문의 16번째 인물에 대한 궁금증이 커지며 독자의 호기심을 지속적으로 자극한다.
+        또한 곳곳에 놓인 조각상들은 상상력을 확장시키며 이야기에 대한 궁금증을 더욱 높인다.
+      </p>
+      <p class="intro__text" data-reveal data-delay="2" style="margin-top:1.4rem; max-width:54ch">
+        이 마이크로사이트는 책의 핵심 요소인 탐험과 기록의 과정을 경험할 수 있도록 설계하였다.
+        화면에는 집의 공간을 보여주는 이미지를 중심으로 배치하고, 정보는 주인공이 직접 남긴 기록처럼 구성하였다.
+        또한 하나의 기록을 읽은 뒤 다음 기록으로 이동하는 인터랙션을 적용하여 탐험을 이어가는 흐름을 표현하였다.
+        레이아웃은 깔끔하게 유지하되 이미지를 적극적으로 활용하여 집의 신비로운 분위기를 강조하고자 하였다.
+        이를 통해 사용자가 피라네시의 세계를 간접적으로 경험하고, 책에 대한 호기심을 느끼도록 하는 것을 목표로 한다.
+      </p>
+    </section>
+
+    <!-- 다음 연결 -->
+    <section class="section container" style="text-align:center">
+      <span class="eyebrow" data-reveal>Continue</span>
+      <h2 class="intro__title" data-reveal data-delay="1">기록의 끝에서<br />무엇을 마주하게 될까.</h2>
+      <div data-reveal data-delay="2" style="display:flex; gap:1rem; justify-content:center; flex-wrap:wrap; margin-top:1rem">
+        <a href="house.html" class="btn btn--ghost">← The House · 궁전</a>
+        <a href="https://product.kyobobook.co.kr/detail/S000001029413" target="_blank" rel="noopener noreferrer" class="btn btn--solid">책으로 마저 읽기 →</a>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__cols">
+        <div class="footer__col">
+          <h4>Explore</h4>
+          <a href="house.html">The House · 궁전</a>
+          <a href="journal.html">The Journal · 기록</a>
+          <a href="index.html#author">Author · 작가</a>
+          <a href="index.html#trailer">Trailer · 트레일러</a>
+        </div>
+        <div class="footer__col">
+          <h4>Buy</h4>
+          <a href="https://product.kyobobook.co.kr/detail/S000001029413" target="_blank" rel="noopener noreferrer">교보문고</a>
+        </div>
+        <div class="footer__col">
+          <h4>Watch</h4>
+          <a href="https://www.youtube.com/watch?v=UggPg6CHNbs" target="_blank" rel="noopener noreferrer">북 트레일러 (YouTube)</a>
+        </div>
+        <div class="footer__col">
+          <h4>Legal</h4>
+          <a href="#">Terms &amp; Conditions</a>
+          <a href="#">Privacy Policy</a>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <span>© 2026 Piranesi House. All rights reserved.</span>
+        <div class="footer__social">
+          <a href="https://www.youtube.com/watch?v=UggPg6CHNbs" target="_blank" rel="noopener noreferrer" class="link">YouTube</a>
+          <a href="https://product.kyobobook.co.kr/detail/S000001029413" target="_blank" rel="noopener noreferrer" class="link">Kyobo</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
